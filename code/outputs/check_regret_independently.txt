@@ -1,0 +1,5 @@
+$ python3 check_regret_independently.py
+payoff table of the file equals the midpoint table of Section 3: 16 rows
+ACB: 21 dates; stop dates tested over 3 periods and never; largest regret 3/4000000000000 (first attained by player A at phase 0); equals 3/4000000000000 and the value in the file: True
+ADB: 21 dates; stop dates tested over 3 periods and never; largest regret 3/4000000000000 (first attained by player A at phase 0); equals 3/4000000000000 and the value in the file: True
+PASS

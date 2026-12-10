@@ -1,0 +1,5 @@
+$ python3 check_zero_tie_patterns.py
+3 players: 1/8 binary tie patterns have an exact closing route
+4 players: 7/32 binary tie patterns have an exact closing route
+5 players: 37/128 binary tie patterns have an exact closing route
+6 players: 175/512 binary tie patterns have an exact closing route
